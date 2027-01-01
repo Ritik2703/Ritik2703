@@ -9,7 +9,7 @@
 
 **I build the data platforms that tell a bank how secure it actually is.**
 
-[Portfolio](https://ritik-dagar.netlify.app) • [LinkedIn](https://www.linkedin.com/in/ritik-270308) • [Email](mailto:ritikdagar0203@gmail.com)
+[Portfolio](https://ritik-dagar.vercel.app) • [LinkedIn](https://www.linkedin.com/in/ritik-270308) • [Email](mailto:ritikdagar0203@gmail.com)
 
 </div>
 
