@@ -33,6 +33,9 @@ Assistant Vice President and Lead Security Data Engineer at **Barclays** (Noida)
 | **Duplicate records → zero** across 20+ source systems | SHA-256 hash deduplication + Great Expectations reconciliation |
 | **500+ KRI/KCI automated** | One parameterised, config-driven pipeline instead of 500 scripts |
 | **15-minute cyber-ops visibility** | Kinesis streaming + Splunk extraction on a 5-minute cadence |
+| **50+ Tableau / Power BI dashboards** | Risk, compliance and cyber-ops reporting built directly with stakeholders |
+| **40% faster delivery** | AI-assisted development workflow introduced across the team |
+| **Petabyte-scale data processed annually** | Enterprise security, risk and compliance pipelines on AWS/Databricks |
 
 ## What I work with
 
