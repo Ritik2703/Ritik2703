@@ -1,213 +1,72 @@
-# 👋 Ritik Dagar | Senior Data Engineer @ Barclays
+# Ritik Dagar | AVP, Lead Security Data Engineer @ Barclays
 
 <div align="center">
 
-![Data Engineer](https://img.shields.io/badge/Data%20Engineer-Senior%20Level-blue?style=for-the-badge)
-![AWS](https://img.shields.io/badge/AWS-Expert-orange?style=for-the-badge)
-![Spark](https://img.shields.io/badge/Apache%20Spark-Expert-red?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-Expert-green?style=for-the-badge)
+![Databricks](https://img.shields.io/badge/Databricks-PySpark-FF3621?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-Data%20Platform-FF9900?style=for-the-badge)
+![Security](https://img.shields.io/badge/AppSec-Vulnerability%20Analytics-1F6FEB?style=for-the-badge)
+![AI](https://img.shields.io/badge/LLM-MCP%20%7C%20RAG-6E40C9?style=for-the-badge)
 
-🚀 Building scalable data pipelines | 🔐 Security-focused | 📊 Analytics leader | ☁️ Cloud architect
+**I build the data platforms that tell a bank how secure it actually is.**
 
-[Website](https://ritik-dagar.netlify.app) • [LinkedIn](https://linkedin.com/in/ritikdagar) • [Email](mailto:ritikdagar0203@gmail.com)
+[Portfolio](https://ritik-dagar.netlify.app) • [LinkedIn](https://www.linkedin.com/in/ritik-270308) • [Email](mailto:ritikdagar0203@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💼 About Me
+## About
 
-Senior Data Engineer at **Barclays** with **5+ years** of experience leading data engineering initiatives for enterprise-scale systems. I architect, build, and optimize data pipelines that process multiple KRI/KCI metrics daily, serving critical risk, compliance, and cybersecurity operations.
+Assistant Vice President and Lead Security Data Engineer at **Barclays** (Noida), with ~6 years building enterprise data platforms — from ETL engineering to leading the security-posture analytics that CISO leadership and regulators read every week. I lead a team of 15 engineers across data engineering, AppSec and vulnerability-management analytics, and I build AI-native tooling (LLM pipelines, MCP servers, RAG) on top of governed data.
 
-🎯 **Passion**: Building production-grade, secure, and scalable data systems  
-🏆 **Focus**: AWS data engineering, real-time streaming, data governance  
-💡 **Mission**: Empowering teams with data-driven insights  
+- **Security Posture Intelligence Platform** — application-security and vulnerability data across ~5,000 applications and ~100,000 GitLab repositories, unified for risk-based prioritisation with CVSS / EPSS / CISA KEV.
+- **500+ KRI/KCI metrics automated** end to end, zero manual touch, feeding weekly CISO and regulatory reporting.
+- **Recognised by the CISO organisation for 5 automation initiatives.**
 
----
+## Impact, in numbers
 
-## 📊 Key Achievements
+| Result | How |
+|---|---|
+| **3.5 hours → 28 minutes (−87%)** | Profiled a skewed PySpark job, fixed join strategy and partitioning |
+| **−35% AWS platform cost** | Right-sizing, storage tiering and workload scheduling |
+| **Vulnerability SLA adherence 85% → 99%** | Aging/SLA analytics that made overdue risk impossible to ignore |
+| **Duplicate records → zero** across 20+ source systems | SHA-256 hash deduplication + Great Expectations reconciliation |
+| **500+ KRI/KCI automated** | One parameterised, config-driven pipeline instead of 500 scripts |
+| **15-minute cyber-ops visibility** | Kinesis streaming + Splunk extraction on a 5-minute cadence |
 
-| Achievement | Impact |
-|-------------|--------|
-| **Glue Job Optimization** | Reduced execution time from 3.5 hours → 28 minutes (87% ⬇️) |
-| **Cost Reduction** | Achieved 35% AWS cost savings through infrastructure optimization |
-| **Data Quality** | Eliminated duplicate incidents (100% accuracy in deduplication) |
-| **Delivery Speed** | 40% faster pipeline delivery using AI-assisted automation |
-| **Team Leadership** | Leading 10+ engineers on AWS data engineering initiatives |
-| **Dashboards Built** | Created 50+ Tableau/Power BI dashboards for stakeholders |
-| **CISO Recognitions** | Multiple recognitions from Chief Information Security Officer |
-| **Automated Metrics** | Automated 500+ KRI/KCI metrics (previously manual process) |
+## What I work with
 
----
+**Data engineering** — Databricks (Delta Lake, Unity Catalog), PySpark, Python, SQL, Snowflake, dbt, SSIS, Kafka, Structured Streaming, REST APIs, Tableau
 
-## 🛠️ Tech Stack
+**Cloud & platform** — AWS (S3, Glue, Lambda, Redshift, Kinesis, Step Functions, EventBridge, IAM), Terraform, GitLab CI/CD, GitHub Actions
 
-### **Data Processing**
-```
-Apache Spark (PySpark) | AWS Glue | Databricks | Pandas | NumPy
-```
+**Security analytics** — SAST / SCA / container / cloud / secrets scanning, DevSecOps, OWASP, vulnerability lifecycle & SLA management, KRI/KCI regulatory reporting; Wiz, Prisma Cloud, Tanium, CrowdStrike, Microsoft Defender, Splunk, MITRE ATT&CK
 
-### **Cloud & Infrastructure**
-```
-AWS (S3, Redshift, Lambda, Kinesis, Glue, EventBridge, Step Functions, DynamoDB)
-Terraform | CloudFormation | Docker | Kubernetes
-```
+**AI** — LLM data pipelines, MCP servers, RAG over governance documentation, vector-based threat detection, semantic layers for BI, prompt engineering
 
-### **Databases & Data Warehousing**
-```
-Redshift | Snowflake | Delta Lake | DynamoDB | PostgreSQL
-```
+## Featured work
 
-### **Streaming & Real-time**
-```
-Apache Kafka | AWS Kinesis | AWS Lambda | Spark Streaming
-```
+| Project | What it shows |
+|---|---|
+| [Data Engineering Handbook — Beginner to Production](https://github.com/Ritik2703/Data-Engineering-Handbook-Mastery-From-Beginner-to-Production) | A complete, production-first data-engineering curriculum: fundamentals to system design, governance, and AI-native data engineering |
+| [KRI/KCI Medallion Lakehouse](https://github.com/Ritik2703/kri-kci-medallion-lakehouse) | Bronze → Silver → Gold pattern behind governed risk metrics: Auto Loader, SHA-256 dedup, SCD Type 2 |
+| [Cyber Threat Visibility Platform](https://github.com/Ritik2703/cyber-threat-visibility-platform) | Splunk → Kinesis → Lambda streaming for 15-minute operational threat visibility |
+| [Vector Threat Detection](https://github.com/Ritik2703/vector-threat-detection) | Embedding-based similarity search to surface variants of known attack patterns |
+| [RAG Governance Assistant](https://github.com/Ritik2703/rag-governance-assistant) | Source-cited answers over policy/control documentation |
+| [LLM Tableau Semantic Layer](https://github.com/Ritik2703/llm-tableau-semantic-layer) | Dashboards that explain their own calculations in plain English |
 
-### **Data Quality & Governance**
-```
-Great Expectations | dbt | Data Contracts | Lineage Tracking
-```
+More applied builds: [GenAI Data Catalog](https://github.com/Ritik2703/genai-data-catalog) • [Data Quality Observability](https://github.com/Ritik2703/data-quality-observability) • [Data Contract Enforcement](https://github.com/Ritik2703/data-contract-enforcement) • [Pipeline Cost Observability](https://github.com/Ritik2703/pipeline-cost-observability) • [The Data Engineer's Operating System](https://github.com/Ritik2703/The-Data-Engineer-s-Operating-System)
 
-### **Monitoring & Observability**
-```
-CloudWatch | Splunk | Custom Metrics | Alerting
-```
+## Background
 
-### **Languages & Tools**
-```
-Python | SQL | YAML | JSON | Git | GitLab CI/CD
-```
-
-### **GenAI & ML**
-```
-Claude API | LangChain | Vector Embeddings | Scikit-learn
-```
+- **Barclays** — Data Engineer (Pune, 2021) → Senior Data Engineer (Noida, 2023) → AVP, Lead Security Data Engineer (2024–present)
+- **B.Tech, Computer Science** — SRM Institute of Science and Technology, 2017–2021, First Class with Distinction (89.25%)
+- **AWS Foundational Certification**, with deep hands-on AWS data-platform experience
 
 ---
-
-## 🎯 Featured Work/Projects
-
-### 1. 📊 **Data Engineering Handbook: Mastery From Beginner to Production** ⭐⭐⭐⭐⭐
-A complete, zero-to-hero Data Engineering curriculum — 16 modules covering everything from absolute fundamentals to system design judgment that separates a Data Engineer from a Senior/Architect, the governance/quality/MLOps maturity that separates a "best possible" resource from a good one, AND the 2026 frontier of AI-native data engineering (RAG, MCP, AI agents). Legacy tools AND cutting-edge tech, both covered honestly, side by side, with real company context throughout.
-**Repo**: [Data-Engineering-Handbook-Mastery-From-Beginner-to-Production](https://github.com/Ritik2703/Data-Engineering-Handbook-Mastery-From-Beginner-to-Production)
-
-### 2. 📊 **The-Data-Engineer-s-Operating-System** ⭐⭐⭐
-This is a structured, hands-on, production-grade path to becoming a Data Engineer - Theory + Hands-on + Interview Questions + Production Problems + Real Projects, all in one place.
-**Repo**: [The-Data-Engineer-s-Operating-System](https://github.com/Ritik2703/The-Data-Engineer-s-Operating-System)
-
-
-### 3. 📊 **KRI/KCI Medallion Lakehouse** ⭐ Most Comprehensive
-- **Architecture**: Bronze → Silver → Gold medallion pattern
-- **Tech Stack**: Spark, Redshift, S3, Terraform
-- **Features**: Auto Loader, SHA-256 dedup, SCD Type 2, WLM, CloudWatch
-- **Performance**: Processes 500+ metrics daily
-- **Status**: Production-ready
-- **Repo**: [kri-kci-medallion-lakehouse](https://github.com/Ritik2703/kri-kci-medallion-lakehouse)
-
-### 4. 🛡️ **Cyber Threat Visibility Platform** ⭐ Real-time Streaming
-- **Architecture**: Splunk → Kinesis → Lambda → Glue → Redshift
-- **Tech Stack**: Kinesis, Lambda, Glue, DynamoDB, Python
-- **Features**: 8 shards, 15-min SLA, anomaly detection, alerting
-- **Throughput**: Real-time threat processing
-- **Status**: Production-ready
-- **Repo**: [cyber-threat-visibility-platform](https://github.com/Ritik2703/cyber-threat-visibility-platform)
-
-
----
-
-## 📈 Impact & Recognition
-
-### **Performance Metrics**
-- ⚡ **3.5h → 28 min**: 87% reduction in job execution time
-- 💰 **35% cost savings**: AWS infrastructure optimization
-- 🎯 **100% accuracy**: Duplicate incident elimination
-- ⚙️ **40% faster**: AI-assisted automation
-
-### **Leadership**
-- 👥 Leading 10+ engineers on AWS data engineering
-- 🎓 Mentoring junior engineers on best practices
-- 📊 Presenting data strategies to C-suite executives
-- 🏆 Multiple CISO recognitions for impact
-
-### **Scale**
-- 📈 500+ KRI/KCI metrics automated
-- 🔄 50+ dashboards created & maintained
-- 🛡️ 24/7 monitoring of critical data pipelines
-- 📊 Processing petabytes of data annually
-
----
-
-## 🏅 Skills
-
-### **Core Competencies**
-- **Data Architecture**: Medallion pattern, data lakes, lakehouses
-- **Distributed Processing**: Spark optimization, partitioning strategies
-- **Cloud Engineering**: AWS services, Terraform, infrastructure design
-- **Real-time Systems**: Streaming architectures, event processing
-- **Security**: Encryption, IAM, compliance, audit logging
-- **DevOps**: CI/CD, monitoring, observability
-- **GenAI**: LLM integration, vector databases, RAG systems
-
----
-
-## 💻 Portfolio & More
-
-🌐 **Portfolio Website**: [ritik-dagar.netlify.app](https://ritik-dagar.netlify.app)  
-📦 **Complete Project Package Repositories**: [Data Enginnering Projects (Production Grade)](https://github.com/Ritik2703)  
-📄 **Resume**: [Download PDF](https://ritik-dagar.netlify.app)  
-
----
-
-## 🔥 What I Can Help With
-
-- 🏗️ **Architecture Design**: Data lakes, real-time pipelines, microservices
-- 🚀 **Performance Optimization**: Query tuning, Spark optimization, cost reduction
-- 📊 **Data Governance**: Quality frameworks, contracts, lineage
-- ☁️ **AWS Solutions**: Glue, Redshift, Kinesis, Lambda, Step Functions
-- 🔐 **Security & Compliance**: Encryption, IAM, audit logging
-- 🤖 **GenAI Integration**: LLM APIs, RAG systems, semantic layers
-- 👥 **Team Leadership**: Mentoring, technical strategy, best practices
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in discussing:
-- 📊 Data engineering challenges
-- 🏗️ Architecture decisions
-- ☁️ AWS best practices
-- 🔐 Data security & governance
-- 🤖 GenAI applications
-- 💼 Career opportunities
 
 <div align="center">
 
-[📧 Email](mailto:ritikdagar0203@gmail.com) • [💼 LinkedIn](https://www.linkedin.com/in/ritik-270308) • [🌐 Website](https://ritik-dagar.netlify.app) • [📂 GitHub](https://github.com/Ritik2703)
+*Governed data. Honest numbers. Automation that removes manual work instead of moving it.*
 
 </div>
-
----
-
-## 🎯 Open Source & Contributions
-
-I'm passionate about open source and contributing to the data engineering community. Check out my repositories for:
-- Production-ready code
-- Best practices
-- Real-world examples
-- Comprehensive documentation
-
-**Looking to collaborate?** Let's build something amazing together! 🚀
-
----
-## ⚡ Quick Facts
-
-- 🏢 **Currently**: Senior Data Engineer @ Barclays
-- 📍 **Location**: India
-- ⏰ **Experience**: 5+ years in data engineering
-- 🎯 **Specialization**: AWS, Spark, Real-time pipelines
-- 🌟 **Passion**: Building secure, scalable data systems
-- 📚 **Hobby**: Learning new technologies, mentoring engineers
-
-
-**Let's build great data systems together!** 💪
-
